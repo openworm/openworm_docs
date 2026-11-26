@@ -6,7 +6,7 @@ OpenWorm general
 
 ### Why _C. elegans_?
 
-The tiny worm _C. elegans_ is by far the most understood and studied animal with a brain in all of biology -- first genome mapped, exactly 302 neurons with a complete connectome, and three Nobel prizes awarded for work on it. When making a complex computer model, it is important to start where the data are the most complete. For the full story, see the [Background](background/) page.
+The tiny worm _C. elegans_ is by far the most understood and studied animal with a brain in all of biology -- first genome mapped, exactly 302 neurons with a complete connectome, and three Nobel prizes awarded for work on it. When making a complex computer model, it is important to start where the data are the most complete. For the full story, see the [Background](background.md) page.
 
 ### What does the real worm do?
 
@@ -39,7 +39,7 @@ We now have a formal **3-tier validation framework** (DD010):
 - **Tier 2:** Circuit-level functional connectivity (must correlate r > 0.5 with [Randi 2023](https://doi.org/10.1038/s41586-023-06683-4) whole-brain imaging)
 - **Tier 3:** Behavioral kinematics (speed, wavelength, frequency within +/-15% of Schafer lab database)
 
-**Tiers 2 and 3 are blocking** — code cannot merge if validation regresses. See the [Validation page](validation/) for details.
+**Tiers 2 and 3 are blocking** — code cannot merge if validation regresses. See the [Validation page](validation.md) for details.
 
 ### Is there only one solution to all those variables in the connectome that will make a virtual _C. elegans_ that resembles a real one, or are there multiple?
 
@@ -61,7 +61,7 @@ Once the simulation of the nervous system is driving the physics-enabled body of
 
 To make this project move faster, we'd love more help from motivated folks. Both programmers and experimentalists. We have a lot we want to do and not enough hands to do it.
 
-Read more about ways to help [on our website](https://www.openworm.org/get_involved.html) or check the [contributor guide](community/).
+Read more about ways to help [on our website](https://www.openworm.org/get_involved.html) or check the [contributor guide](community.md).
 
 ### Where I could read about your "to do's?"
 

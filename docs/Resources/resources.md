@@ -72,7 +72,7 @@ that we have come across and adapted on Google Drive.
 
 ### C. elegans NeuroML model in NeuroConstruct
 
-The NeuroML conversion of the [Virtual Worm Blender files](https://caltech.wormbase.org/virtualworm/) has been imported into a [neuroConstruct](https://www.neuroConstruct.org) project. [This page](running-nc/) provides instructions for obtaining the latest version of neuroConstruct, getting the latest CElegans project and generating/visualizing the cells and connections.
+The NeuroML conversion of the [Virtual Worm Blender files](https://caltech.wormbase.org/virtualworm/) has been imported into a [neuroConstruct](https://www.neuroConstruct.org) project. [This page](running-nc.md) provides instructions for obtaining the latest version of neuroConstruct, getting the latest CElegans project and generating/visualizing the cells and connections.
 
 ![CElegansnC](https://github.com/openworm/CElegansNeuroML/raw/master/CElegans/images/CElegans_nC.png)
 
