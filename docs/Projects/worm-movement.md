@@ -67,3 +67,10 @@ Associated Repositories
 - [https://github.com/Behavioural-Genomics/tracking](https://github.com/Behavioural-Genomics/tracking) (Closed)
 - [https://github.com/ver228/Multiworm_Tracking](https://github.com/ver228/Multiworm_Tracking) (Avelino Javer's work)
 - [https://github.com/KezhiLi/Tracking_Hypo](https://github.com/KezhiLi/Tracking_Hypo)   (Kezhi Li's work; the computer vision code)
+
+---
+
+## Continue Reading
+
+- **[Validation Framework](../validation.md)** — The 3-tier validation strategy (movement is Tier 3)
+- **[Projects Overview](../projects.md)** — All active projects

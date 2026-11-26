@@ -4,18 +4,19 @@ Introduction to OpenWorm
 Welcome
 -------
 
-[OpenWorm](http://www.openworm.org) is an open source project and open science community dedicated to creating the world's first whole organism in a computer, a _C. elegans_ nematode, via bottom-up "systems biology" computational modeling. 
+[OpenWorm](https://www.openworm.org) is an open source project and open science community dedicated to creating the world's first whole organism in a computer, a _C. elegans_ nematode, via bottom-up "systems biology" computational modeling.
 
 It is an association of highly motivated scientists, engineers, coders, and curious citizens from around the world who believe in open science and open access.
 
 Table Of Contents
 -----------------
 
-- [Projects](projects/)
-- [Community](community/)
-- [Background](background/)
 - [Modeling Approach](modeling/)
-- [Resources](Resources/resources/)
+- [Validation](validation/) — How we know it's working (3-tier framework)
+- [Projects](projects/) — Active repositories
+- [Community](community/) — Get involved, contribute, join meetings
+- [Background](background/) — History, why _C. elegans_, modeling concepts
+- [Resources](Resources/resources/) — Simulation engines, data sets, tools
 - [Frequently Asked Questions](faq/)
 
 Mission/Vision
@@ -43,6 +44,8 @@ We've created this documentation to help orient you to the different locations o
 
 The [modeling approach page](modeling/) explains how we have broken down this problem and what steps we are currently taking.
 
+The [validation page](validation/) explains our 3-tier framework (DD010) for ensuring the simulation matches real worm behavior at single-cell, circuit, and behavioral levels.
+
 The [resources page](Resources/resources/) has a gallery of content that has been produced by the project, including simulation engines, visualization environments, and data sets.
 
 There are a lot of additional questions you may have about the project. We have assembled a [frequently asked questions (FAQ)](faq/) document to help you. You may also wish to use the search feature in our documentation (top left).
@@ -50,16 +53,6 @@ There are a lot of additional questions you may have about the project. We have 
 Contributing to OpenWorm
 ------------------------
 
-We primarily use Slack to communicate and coordinate our daily activities, you are welcome to join us! For an invitation, fill out our [volunteer application form](https://goo.gl/3ncZWn).
-
-We recommend as well that you sign up to [this mailing list](https://groups.google.com/forum/?fromgroups#!forum/openworm-discuss) (though not as active as Slack) and peruse the archives to get a sense of what is going on.
-
-Then, please browse our [project list](projects/) to understand the different areas where work is happening. To put the projects in context, you will find it useful to read more about the big picture idea of the [modeling approach](modeling/) we are taking.
-
-If you are interested in a specific programming language, check out links to issues specifically for [Python](https://github.com/openworm/OpenWorm/issues?direction=desc&labels=python&page=1&sort=comments&state=open) or [C++](https://github.com/openworm/OpenWorm/issues?direction=desc&labels=c%2B%2B&page=1&sort=comments&state=open). We also have a lot of Java and Javascript/HTML/CSS development going on as part of [Geppetto](http://www.geppetto.org/). See the [list of Geppetto issues here](https://github.com/orgs/openworm/projects/13).
-
-If you have questions about specific things you find, please post them to [the list](https://groups.google.com/forum/?fromgroups#!forum/openworm-discuss).
-
-More information about the process of making a contribution is available on our [community page](community/)
+Get started on the **[Community page](community/)** — it walks you through joining Slack, finding work, and submitting your first contribution. The [project list](projects/) is a useful companion for understanding the different areas where work is happening, in the context of the broader [modeling approach](modeling/).
 
 While the heart of OpenWorm is computational modeling, we are always looking for people with talents beyond programming to contribute. Are you a graphic designer, writer, PR specialist or simply someone with a love of science and expertise to share? Please reach out to us at <info@openworm.org> to discuss opportunities with OpenWorm.
