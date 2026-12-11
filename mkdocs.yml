@@ -26,13 +26,14 @@ nav:
       - Worm Browser: Projects/browser.md
       - DevoWorm: Projects/DevoWorm.md
       - Docker simulation stack: Projects/docker.md
-      - Movement: Projects/worm-movement.md
-      - Geppetto: Projects/geppetto.md
-      - Optimization: Projects/optimization.md
-      - Representation: Projects/datarep.md
       - Community Outreach: Projects/community-proj.md
-      - Muscle / Neuron /  Channel: Projects/muscle-neuron-integration.md
-      - C. elegans Robots: Projects/c-elegans-robot.md
+      - Legacy projects:
+        - Movement: Projects/worm-movement.md
+        - Geppetto: Projects/geppetto.md
+        - Optimization: Projects/optimization.md
+        - Data Representation: Projects/datarep.md
+        - Muscle / Neuron /  Channel: Projects/muscle-neuron-integration.md
+        - "<i>C. elegans</i> Robots": Projects/c-elegans-robot.md
   - Contributing:
       - Overview: contributing/index.md
       - How Contributing Works: contributing/how-contributing-works.md

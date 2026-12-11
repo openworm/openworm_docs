@@ -1,6 +1,11 @@
 Movement Analysis
 ===================
 
+!!! warning "Requires update!"
+    Please note that the OpenWorm docs are currently undergoing a major overhaul.
+
+    This page will require significant updates and many parts of it may well be out of date. 
+
 In order to know that we are making meaningful scientific progress, we need to validate the model using information from real worms. The movement analysis team is working with an existing database of worm movement to make the critical comparisons.
 
 The main goal of the Movement Analysis team is to finish a test pipeline so the OpenWorm project can run a behavioural phenotyping of its virtual worm, using the same statistical tests the Schafer lab used on their real worm data.

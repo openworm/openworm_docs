@@ -1,6 +1,9 @@
 ## OpenWorm Projects
 
-The OpenWorm project is currently laid out into the major areas shown below:
+!!! info "Currently active GitHub projects"
+    For direct links to all the currently active GitHub repositories, see [here](https://github.com/openworm/.github/blob/main/testsheet/README.md).
+
+The OpenWorm project is currently laid out into the major areas shown below.
 
 ###  Currently active projects
 
