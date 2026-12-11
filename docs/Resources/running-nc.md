@@ -11,7 +11,7 @@ This page provides instructions for obtaining the latest version of neuroConstru
 Install neuroConstruct and the CElegans project
 -----------------------------------------------
 
-There is a [quick-start zip file](https://www.dropbox.com/s/xdu1bh5sq2x1nx6/CElegansNeuroConstructBundle-snapshot-20140107.zip) containing neuroConstruct and the C. elegans connectome project. Installation instructions are in the file [README.txt](https://github.com/rayner/CElegansNeuroConstructBundle/blob/master/README.txt) inside the zip file.
+There is a [quick-start zip file](https://www.dropbox.com/s/xdu1bh5sq2x1nx6/CElegansNeuroConstructBundle-snapshot-20140107.zip) containing neuroConstruct and the _C. elegans_ connectome project. Installation instructions are in the file [README.txt](https://github.com/rayner/CElegansNeuroConstructBundle/blob/master/README.txt) inside the zip file.
 
 If you have any problems installing the quick-start package, please e-mail openworm-bundle -at- magic-cookie.co.uk with a description of what went wrong.
 
@@ -79,7 +79,7 @@ This section describes how to install directly from the GitHub repositories. If 
 
 ### Install the latest neuroConstruct
 
-First, [get the latest version of neuroConstruct from GitHub](https://github.com/NeuralEnsemble/neuroConstruct/blob/master/INSTALL). While there are binary installers available on the neuroConstruct download page, it's best to use the latest version of this application from the GitHub repository, as this will most likely be the version in which the C. elegans project was last saved.
+First, [get the latest version of neuroConstruct from GitHub](https://github.com/NeuralEnsemble/neuroConstruct/blob/master/INSTALL). While there are binary installers available on the neuroConstruct download page, it's best to use the latest version of this application from the GitHub repository, as this will most likely be the version in which the _C. elegans_ project was last saved.
 
 For full details on installing neuroConstruct from GitHub, see here: <https://github.com/NeuralEnsemble/neuroConstruct/blob/master/INSTALL>
 

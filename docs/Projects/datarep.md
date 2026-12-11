@@ -1,6 +1,13 @@
 Data Collection and Representation
 ==================================
 
+!!! warning "Requires update!"
+    Please note that the OpenWorm docs are currently undergoing a major overhaul.
+
+    This page will require significant updates and many parts of it may well be out of date. 
+    
+    A key missing part of the data management process in OpenWorm which has not been mentioned here is the [_C. elegans_ Connectome Toolbox](https://openworm.org/ConnectomeToolbox/).
+
 There is not a single data source for our simulation; in fact one of our unique challenges is coming up with new ways to work out how to integrate multiple data sets together. On this page you can read about how different dataset are used in the model.
 
 Being an integrative model, OpenWorm utilizes different datasets, each with different file formats and interfaces to the model. There is no master representation of all the data incorporated into the model, instead our aim is to keep the model open to be able to cope with different data structures.

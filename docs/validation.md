@@ -1,6 +1,10 @@
 How We Know It's Working: The Validation Framework
 ===================================================
 
+!!! warning "Currently under construction!!"
+    This page is currently undergoing a major overhaul!
+    Please check back again later...
+
 Building a digital worm is one thing. Knowing it's *right* is another.
 
 A simulation might produce something that looks like a worm crawling — but if the neurons inside are firing for the wrong reasons, the first change you make will break everything. OpenWorm's validation framework, specified in **DD010: Validation Framework**, addresses this with a principle borrowed from software engineering: **test at every level, not just the final output**.

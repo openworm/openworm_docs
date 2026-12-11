@@ -1,6 +1,11 @@
 Muscle-Neuron-Channel Integration
 =================================
 
+!!! warning "Requires update!"
+    Please note that the OpenWorm docs are currently undergoing a major overhaul.
+
+    This page will require significant updates and many parts of it may well be out of date. 
+
 High-level Overview
 -------------------
 
