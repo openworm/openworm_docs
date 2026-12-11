@@ -25,7 +25,7 @@ The _C. elegans_ connectome is a neural network wiring diagram that specifies sy
 
 Bionet is an attempt to compute the connection strengths that produce desired sensory-motor behaviors. This is done by a hybrid genetic algorithm that trains a large space of 3000+ weights representing synapse connection strengths to perform given sensory-motor sequences. The algorithm uses both global and local optimization techniques that take advantage of the topology of the connectome. An artificial worm embodying the connectome and trained to perform sensory-motor behaviors taken from measurements of the actual _C. elegans_ would then behave realistically in an artificial environment. This is an important step toward creating a fully functional artificial worm. Indeed, knowing the artificial weights might cast light on the actual ones.
 
-Using the NEURON simulation tool as a fitness evaluation function, the pharyngeal neuron assembly has been trained to produce given activation patterns, reducing activation differences from more than 50% to less than 5%. Looking ahead, training worm locomotion behaviors using Movement Validation measurements as models will allow the neural network to drive the Sibernetic body model realistically.
+Using the NEURON simulation tool as a fitness evaluation function, the pharyngeal neuron assembly has been trained to produce given activation patterns, reducing activation differences from more than 50% to less than 5%. Looking ahead, training worm locomotion behaviors using Movement Validation measurements as models will allow the neural network to drive the [Sibernetic](sibernetic.md) body model realistically.
 
 Issues list
 -----------
@@ -65,3 +65,11 @@ Associated Repositories
 </tr>
 </tbody>
 </table>
+
+---
+
+## Continue Reading
+
+- **[How It Works: Modeling](../modeling.md)** — How optimization fits into the multi-scale architecture
+- **[Validation Framework](../validation.md)** — The tests that optimization must satisfy
+- **[Projects Overview](../projects.md)** — All active projects

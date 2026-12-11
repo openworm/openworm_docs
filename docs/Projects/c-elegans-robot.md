@@ -19,6 +19,7 @@ Repository
 [OpenWorm robots](https://github.com/openworm/robots) repository on GitHub.
 
 Folders:
+
 1. WormHost: PC code to communicate with the onboard Raspberry Pi.
 2. WormRPi: Raspberry Pi onboard code.
 3. WormESP32: ESP32 onboard code.
@@ -32,3 +33,10 @@ Boyle, Berri and Cohen, "Gait modulation in C. elegans: an integrated neuromecha
 
 Eduardo J. Izquierdo and Randall D. Beer, "An Integrated Neuromechanical Model of Steering in C. elegans", ECAL15
 
+---
+
+## Continue Reading
+
+- **[Archived Projects](../archived_projects.md#connectome-engine-lego-robot)** — Historical context for the Lego robot demonstration
+- **[How It Works: Modeling](../modeling.md)** — The full multi-scale simulation architecture
+- **[Projects Overview](../projects.md)** — All active projects
