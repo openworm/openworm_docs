@@ -1,35 +1,45 @@
 # openworm_docs
 
-Documentation for OpenWorm, hosted at <http://docs.openworm.org>.
+Documentation for OpenWorm, hosted at <https://docs.openworm.org>.
 
 [![Make Documentation][CI-badge]][CI]
 
-Simply modifying the markdown files in this repository should automatically
-trigger the site to be built and updated via [Read the Docs:dev-openworm-docs][RTD-proj].
-More information on contributing to this documentation is available at
-[docs.openworm.org/community][Contributing] (which is generated from
-[docs/community.md][Contributing-local]).
+The site is built with [MkDocs] from the markdown files in [docs/](docs/); the
+navigation is defined in [mkdocs.yml](mkdocs.yml). Merging changes to `master`
+automatically rebuilds the site and publishes it to <https://docs.openworm.org>
+via GitHub Pages. More information on contributing to this documentation is
+available at [docs.openworm.org/community][Contributing] (which is generated
+from [docs/community.md][Contributing-local]).
 
 For information on OpenWorm itself and contributing in general, see
-<http://openworm.org> and [getting involved].
+<https://openworm.org> and [getting involved].
 
-[RTD-proj]: https://readthedocs.org/projects/dev-openworm-docs
-[Contributing]: http://docs.openworm.org/en/latest/community#contributing-to-the-openworm-documentation
+[MkDocs]: https://www.mkdocs.org
+[Contributing]: https://docs.openworm.org/community/#contributing-to-the-openworm-documentation
 [Contributing-local]: docs/community.md
-[getting involved]: http://openworm.org/get_involved.html
+[getting involved]: https://openworm.org/get_involved.html
 [CI-badge]: https://github.com/openworm/openworm_docs/actions/workflows/mkdocs.yml/badge.svg
 [CI]: https://github.com/openworm/openworm_docs/actions/workflows/mkdocs.yml
 
 ## Building
 
-Commits should be automatically built by continuous integration (CI), including
-branches and pull requests. Changes to the `master` branch will propagate to
-<http://docs.openworm.org> via [the Read the Docs project][RTD-proj].
+Every push and pull request to `master` or `development` is built by
+[GitHub Actions][CI]:
 
-Note that CI is automatically run every hour to pull in metadata from @OpenWorm
-repositories (specifically, root files matching `.openworm.*`).
-If changes are found, the CI itself will commit to `master` under the username
-@openworm-bot.
+- **Pull requests** from branches in this repository get a preview of the
+  built site at `https://docs.openworm.org/preview/<branch-name>/` (characters
+  other than letters, digits and `-` in the branch name become `-`). The link is
+  posted as a comment on the PR, and the preview is removed when the PR is
+  closed. Pull requests from forks can't get a preview, because GitHub doesn't
+  give them permission to push to `gh-pages`.
+- **Pushes to `master`** are deployed to the `gh-pages` branch, which serves
+  <https://docs.openworm.org>.
+
+Each build also regenerates the [Repos page](https://docs.openworm.org/Community/repositories/)
+from metadata in the OpenWorm GitHub repositories (root files matching
+`.openworm.*`, such as this repo's [.openworm.yml](.openworm.yml)). Metadata
+changes in other repositories are picked up the next time this repository is
+built.
 
 ### Local development
 
@@ -37,10 +47,23 @@ Requirements:
 
 - `python` (including `pip`)
 - `make` or `pymake` (`pip install py-make`)
+- the Cairo graphics library and `pkg-config`, needed to install `pycairo`
+  (for example `brew install cairo pkg-config` on macOS, or
+  `apt install libcairo2-dev pkg-config` on Debian/Ubuntu)
 
 ```
-(py)make install  # installs other dependencies
-(py)make check    # basic tests
-(py)make build    # creates static site/
-(py)make serve    # hosts website locally (<http://127.0.0.1:8000>)
+(py)make install        # installs other dependencies
+(py)make check          # lints build.py (black, flake8)
+(py)make build          # generates the Repos page (see below), then builds site/
+(py)make serve          # runs make build, then hosts the site at http://127.0.0.1:8000
+```
+
+`make build` runs `build.py`, which generates the Repos page from the GitHub API.
+Without a `GITHUB_TOKEN` in the environment it skips the API and writes a short
+placeholder page instead, so the rest of the site still builds. To generate the
+real page locally:
+
+```
+export GITHUB_TOKEN=<your token>
+make serve
 ```
