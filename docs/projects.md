@@ -20,7 +20,8 @@ The OpenWorm project is currently laid out into the major areas shown below:
 -   [Muscle-Neuron integration](../Projects/muscle-neuron-integration/)
 -   [_C. elegans_ robots](../Projects/c-elegans-robot/)
 
-<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/832c1c53-2840-421f-9546-01499bb9c753" id="pf3oYI3Y1wfX"></iframe></div>
+<!-- Removing as out of date, also issues with lucidchart
+<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/832c1c53-2840-421f-9546-01499bb9c753" id="pf3oYI3Y1wfX"></iframe></div>-->
 
 **NeuroMechanical Modeling - Sibernetic**
 
