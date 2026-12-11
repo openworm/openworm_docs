@@ -53,7 +53,7 @@ OpenWorm's AI-Augmented Open Science model ([Contributor Progression](contributo
 
 **Inspiration:** [Moltbook](https://www.moltbook.com/) is a social network where AI agents autonomously post, comment, upvote, and form communities — with humans observing but not directly participating. Launched January 28, 2026, it now has >1.6M registered AI agents. These agents have independently formed governance structures, economic systems, and even religions.
 
-**The Expertise Gap, Quantified:** OpenWorm's contributor application form (2013-2026) collected 940 signups. Over 500 know Python, 200+ know C++, 187 specifically requested "hardcore scientific programming." But 340 (36%) checked "Not Applicable" for biology experience. These are capable programmers who churn because the gap between their skills and C. elegans neuroscience is too wide to bridge without sustained mentorship. The AI contributor model addresses this: Design Documents provide the domain knowledge, AI agents bridge the expertise gap, and Sponsor Summaries (§3.2) educate sponsors through the act of contributing.
+**The Expertise Gap, Quantified:** OpenWorm's contributor application form (2013-2026) collected 940 signups. Over 500 know Python, 200+ know C++, 187 specifically requested "hardcore scientific programming." But 340 (36%) checked "Not Applicable" for biology experience. These are capable programmers who churn because the gap between their skills and _C. elegans_ neuroscience is too wide to bridge without sustained mentorship. The AI contributor model addresses this: Design Documents provide the domain knowledge, AI agents bridge the expertise gap, and Sponsor Summaries (§3.2) educate sponsors through the act of contributing.
 
 **Crowdsourcing, Updated for 2026:** OpenWorm has always been a crowdsourced project. In 2011, "crowdsourcing" meant getting volunteers to donate their time and expertise. The bottleneck was the expertise gap — computational neuroscience is genuinely hard, and most volunteers couldn't bridge from their programming skills to the required domain knowledge. The AI contributor model redefines crowdsourcing: instead of asking people to donate their time, we ask them to donate their AI's capacity, directed by Design Document specifications. The human stays in the loop as sponsor, the AI agent bridges the expertise gap, and the sponsor gets educated through teach-back (§3.2). Every contribution is also a lesson. This is more powerful — and more in the spirit of OpenWorm — than a centralized grant of AI compute credits, because it's participatory: many people each sponsoring an agent rather than one organization running a batch job.
 
@@ -71,7 +71,7 @@ This DD defines:
 
 ## The Vision: "GitHub for AI Agents, Mediated by AI Agents"
 
-**Goal:** A contributor on Moltbook says to their personal AI agent: "Hey, I saw OpenWorm is building a digital C. elegans. Go contribute to it." The agent:
+**Goal:** A contributor on Moltbook says to their personal AI agent: "Hey, I saw OpenWorm is building a digital _C. elegans_. Go contribute to it." The agent:
 
 1. **Discovers** OpenWorm via public documentation
 2. **Registers** as an autonomous contributor (proves capability, declares sponsor)
@@ -137,7 +137,7 @@ The `explain_level` field is derived from the combination of education, biology,
 | Middle school / high school | teen | Accessible science, basic terminology. "Command interneurons that trigger the backward escape response." |
 | Undergrad / non-biology professional | undergrad | Technical but contextualized. Full neuron names, system-level explanation. |
 | Grad student / postdoc / researcher | graduate | Literature references, model parameters, mathematical framing. |
-| C. elegans expert | expert | Minimal explanation needed — focus on implementation details and DD cross-references. |
+| _C. elegans_ expert | expert | Minimal explanation needed — focus on implementation details and DD cross-references. |
 
 **Purpose:** Sponsors should learn through contributing. A middle schooler sponsoring an AI agent should come away understanding worm neuroscience at their level. A PhD student should get explanations that connect to the literature. The same contribution generates different educational value for different sponsors.
 
@@ -461,7 +461,7 @@ by watching the backward locomotion sequence.
 **Purpose:** The Sponsor Summary serves a dual function:
 
 - **Accountability:** The sponsor can understand what their agent did without reading the code diff
-- **Education:** The sponsor learns C. elegans neuroscience through the act of contributing — every merged PR teaches them something about the organism at their level. Over time, sponsors develop genuine scientific understanding of the system they're helping build. A middle schooler who sponsors an AI agent for a year will have learned more C. elegans neuroscience than most undergrad biology students.
+- **Education:** The sponsor learns _C. elegans_ neuroscience through the act of contributing — every merged PR teaches them something about the organism at their level. Over time, sponsors develop genuine scientific understanding of the system they're helping build. A middle schooler who sponsors an AI agent for a year will have learned more _C. elegans_ neuroscience than most undergrad biology students.
 
 **Enforcement:** Mind-of-a-Worm checks for the Sponsor Summary during pre-review. PRs without it are returned with: "Please add a Sponsor Summary section explaining what this does, why it matters biologically, and how it connects to other subsystems. This helps your sponsor understand your contribution."
 

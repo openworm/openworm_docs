@@ -1,6 +1,11 @@
 Optimization engine
 ===================
 
+!!! warning "Requires update!"
+    Please note that the OpenWorm docs are currently undergoing a major overhaul.
+
+    This page will require significant updates and many parts of it may well be out of date. 
+    
 The Optimization engine uses optimization techniques like genetic algorithms to help fill gaps in our knowledge of the electrophysiology of _C. elegans_ muscle cells and neurons.
 
 These two algorithms, Hodgkin-Huxley and SPH, require parameters to be set in order for them to function properly, and therefore create some "known unknowns" or "free parameters" we must define in order for the algorithm to function at all. For Hodgkin-Huxley we must define the ion channel species and set their conductance parameters. For SPH, we must define mass and the forces that one set of particles exert on another, which in turn means defining the mass of muscles and how much they pull. The conventional wisdom on modeling is to minimize the number of free parameters as much as possible, but we know there will be a vast parameter space associated with the model.

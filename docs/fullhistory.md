@@ -81,7 +81,7 @@ January 2014: [OpenWorm Release 5](releases.md)
 
 Summer 2014: Two OpenWorm volunteers are sponsored by the Google Summer of Code program via the [INCF](https://incf.org).
 
-3 November 2014: [Article](https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2014.00137/full): OpenWorm: an open-science approach to modeling Caenorhabditis elegans
+3 November 2014: [Article](https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2014.00137/full): OpenWorm: an open-science approach to modeling _Caenorhabditis elegans_
 
 4-6 November 2014: **Second OpenWorm Conference**, in London, UK.
 
@@ -97,20 +97,20 @@ Summer 2015: One OpenWorm volunteer is sponsored by the Google Summer of Code pr
 
 10 August 2016: [Article](https://f1000research.com/articles/5-1946/v1): Unit Testing, Model Validation, and Biological Simulation
 
-29-30 January 2018: **Royal Society Discussion meeting: Connectome to behaviour: modelling C. elegans at cellular resolution.**
+29-30 January 2018: **Royal Society Discussion meeting: Connectome to behaviour: modelling _C. elegans_ at cellular resolution.**
 [Meeting report](https://royalsocietypublishing.org/doi/10.1098/rstb.2017.0366). 
 
 September 2018: A number of publications from the OpenWorm community following on from the Royal Society Discussion meeting mentioned above:
 
--   [Article](https://royalsocietypublishing.org/doi/10.1098/rstb.2017.0376): Three-dimensional simulation of the Caenorhabditis elegans body and muscle cells in liquid and gel environments for behavioural analysis.
--   [Article](https://royalsocietypublishing.org/doi/10.1098/rstb.2017.0379): c302: a multiscale framework for modelling the nervous system of Caenorhabditis elegans.
+-   [Article](https://royalsocietypublishing.org/doi/10.1098/rstb.2017.0376): Three-dimensional simulation of the _Caenorhabditis elegans_ body and muscle cells in liquid and gel environments for behavioural analysis.
+-   [Article](https://royalsocietypublishing.org/doi/10.1098/rstb.2017.0379): c302: a multiscale framework for modelling the nervous system of _Caenorhabditis elegans_.
 -   [Article](https://royalsocietypublishing.org/doi/10.1098/rstb.2017.0380): Geppetto: a reusable modular open platform for exploring neuroscience data and models.
--   [Article](https://royalsocietypublishing.org/doi/10.1098/rstb.2017.0381): Towards systematic, data-driven validation of a collaborative, multi-scale model of Caenorhabditis elegans.
--   [Article](https://royalsocietypublishing.org/doi/10.1098/rstb.2017.0382): OpenWorm: overview and recent advances in integrative biological simulation of Caenorhabditis elegans.
+-   [Article](https://royalsocietypublishing.org/doi/10.1098/rstb.2017.0381): Towards systematic, data-driven validation of a collaborative, multi-scale model of _Caenorhabditis elegans_.
+-   [Article](https://royalsocietypublishing.org/doi/10.1098/rstb.2017.0382): OpenWorm: overview and recent advances in integrative biological simulation of _Caenorhabditis elegans_.
 
-November 2018: [Article](https://www.sciencedirect.com/science/article/abs/pii/S030326471830220X): Cell differentiation processes as spatial networks: Identifying four-dimensional structure in embryogenesis, [Article](https://www.sciencedirect.com/science/article/abs/pii/S0303264718302120): The Emergent Connectome in Caenorhabditis elegans Embryogenesis.
+November 2018: [Article](https://www.sciencedirect.com/science/article/abs/pii/S030326471830220X): Cell differentiation processes as spatial networks: Identifying four-dimensional structure in embryogenesis, [Article](https://www.sciencedirect.com/science/article/abs/pii/S0303264718302120): The Emergent Connectome in _Caenorhabditis elegans_ Embryogenesis.
 
-15 September 2020: [Article](https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.524791/full): Raising the Connectome: the emergence of neuronal activity and behavior in C. elegans
+15 September 2020: [Article](https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.524791/full): Raising the Connectome: the emergence of neuronal activity and behavior in _C. elegans_
 
 22 December 2020: [Article](https://link.springer.com/epdf/10.1007/s12021-020-09508-1?sharing_token=SfbCril4XIxa5dgqd7LItve4RwlQNchNByi7wbcMAY77bKFVCUdSZ0ZaLpXFrJ62d0wsNV70TpSD7PMHFW2pjlOQt8qjlwvfr5BFDdTMwhzQj9AbfORflfPVm45t-7xEoVn2UKvEnNnJSZYmt67DEQlxSUqkL4lxeCDFwUJpVYA%3D): Data-theoretical Synthesis of the Early Developmental Process
 
@@ -138,7 +138,7 @@ Detailed [spreadsheet](https://docs.google.com/spreadsheets/d/1NclOVMRIqY\_hn-aL
 
 2009 **Jordan Boyle, Netta Cohen at University of Leeds, UK** [_C. elegans_ locomotion: an integrated approach](https://etheses.whiterose.ac.uk/1377/)
 
-2010 **Mailler at Tulsa, USA** [A Biologically Accurate 3D Model of the Locomotion of Caenorhabditis Elegans](https://www.researchgate.net/publication/228374526_A_Biologically_Accurate_3D_Model_of_the_Locomotion_of_Caenorhabditis_Elegans).
+2010 **Mailler at Tulsa, USA** [A Biologically Accurate 3D Model of the Locomotion of _Caenorhabditis elegans_](https://www.researchgate.net/publication/228374526_A_Biologically_Accurate_3D_Model_of_the_Locomotion_of_Caenorhabditis_Elegans).
 
 September 2011 - October 2013 **[Project Nemaload](http://nemaload.davidad.org/) ([David Dalrymple](https://syntheticneurobiology.org/people/display/144/26))**. The aim was to use optogenetics to record the firing dynamics of the _C. elegans_ neurons and then replicate it in a simulation. [He delivered a lecture on the project in November 2011](https://www.youtube.com/watch?v=xW77lANeJas). As of June 2014 [he works for Twitter](https://www.linkedin.com/profile/view?id=66199655) so the project may now be defunct.
 

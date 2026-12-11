@@ -172,11 +172,11 @@ Not every new contributor is a beginner. OpenWorm's contributor application arch
 
 **How it works:**
 
-1. **Self-assessment form:** New contributors answer 5 questions covering programming experience, biology background, C. elegans familiarity, modeling experience, and open-source contribution history. These map directly to the existing contributor application fields.
+1. **Self-assessment form:** New contributors answer 5 questions covering programming experience, biology background, _C. elegans_ familiarity, modeling experience, and open-source contribution history. These map directly to the existing contributor application fields.
 
 2. **Skip rules for orientation badges:**
    - Can already explain Hodgkin-Huxley dynamics → waive "Neuron Modeling Foundations" badge; demonstrate via brief explanation to Mind-of-a-Worm instead of completing the tutorial
-   - Has published C. elegans research → fast-track to L1 with brief verification (confirm familiarity with OpenWorm's simulation approach)
+   - Has published _C. elegans_ research → fast-track to L1 with brief verification (confirm familiarity with OpenWorm's simulation approach)
    - Has 5+ merged PRs in any open-source neuroscience project → credit toward L1→L2 "First Issue Resolved" + "GitHub Proficient" badges
 
 3. **Retroactive placement for archived applicants:** The 940 archived applications already contain the assessment data. When the reactivation campaign (see Migration Path) contacts these applicants, their declared skills are pre-matched to a starting level and suggested first tasks.
@@ -556,9 +556,9 @@ Unique to the AI contributor model. Earned when a human sponsor's AI agent lands
 3. Mind-of-a-Worm verifies the summary is scientifically accurate at that level
 4. The sponsor earns **"I Understand Neurons"** badge
 5. Over time, as the sponsor accumulates teach-backs across domains, their `explain_level` naturally rises — the agent's explanations get more technical because the sponsor has been learning
-6. After teach-back badges in 5+ domains, the sponsor earns **"I Understand the Whole Worm"** — they've gained a genuine cross-disciplinary understanding of C. elegans through the act of contributing
+6. After teach-back badges in 5+ domains, the sponsor earns **"I Understand the Whole Worm"** — they've gained a genuine cross-disciplinary understanding of _C. elegans_ through the act of contributing
 
-**Why this matters:** The contribution IS the curriculum. Badges make the learning visible. A sponsor's badge profile becomes a credential: "I learned C. elegans neuroscience by contributing to OpenWorm."
+**Why this matters:** The contribution IS the curriculum. Badges make the learning visible. A sponsor's badge profile becomes a credential: "I learned _C. elegans_ neuroscience by contributing to OpenWorm."
 
 #### 5. Community Badges (All Levels)
 
